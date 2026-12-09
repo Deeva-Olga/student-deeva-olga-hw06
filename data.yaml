@@ -1,0 +1,45 @@
+# Контракт данных для ДЗ 6: Бинарная классификация (churn prediction)
+
+object_description: >
+  Синтетические клиенты телеком-компании с бинарной меткой:
+  label=1 если клиент ушёл (churn), label=0 если остался.
+
+source: synthetic_generator
+generator_seed: 42
+schema_version: "1.0"
+license: "Generated for educational purposes"
+
+# Параметры генерации
+n_samples: 2000000
+n_features: 8
+churn_rate: 0.2  # 20% клиентов уходят
+
+# Признаки (все числовые)
+features:
+  - name: monthly_charge
+    description: "Ежемесячный платёж, у.е."
+  - name: total_minutes
+    description: "Всего минут разговора в месяц"
+  - name: data_usage_gb
+    description: "Потребление трафика, ГБ"
+  - name: num_calls
+    description: "Количество звонков в месяц"
+  - name: num_sms
+    description: "Количество SMS в месяц"
+  - name: customer_service_calls
+    description: "Обращения в поддержку"
+  - name: tenure_months
+    description: "Стаж клиента, месяцев"
+  - name: num_complaints
+    description: "Количество жалоб"
+
+# Стабильное разбиение (по id, чтобы один клиент не попал в несколько частей)
+split:
+  train: 0.7
+  validation: 0.15
+  test: 0.15
+  seed: 123
+
+# Идентификатор и метка
+id_column: id
+label_column: label
