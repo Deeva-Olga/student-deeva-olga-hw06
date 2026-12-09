@@ -1,0 +1,20 @@
+{
+  "parameters": {
+    "numTrees": 20,
+    "maxDepth": 10,
+    "maxBins": 32,
+    "featureSubsetStrategy": "sqrt",
+    "subsamplingRate": 0.8
+  },
+  "feature_importances": {
+    "monthly_charge": 0.27934163538193224,
+    "total_minutes": 0.059059159915218665,
+    "data_usage_gb": 0.005296382396352975,
+    "num_calls": 0.005489454721170081,
+    "num_sms": 0.005292046477257236,
+    "customer_service_calls": 0.3563948370715776,
+    "tenure_months": 0.2246435235092031,
+    "num_complaints": 0.064482960527288
+  },
+  "caveat": "\u0412\u0430\u0436\u043d\u043e\u0441\u0442\u0438 \u043f\u0440\u0438\u0437\u043d\u0430\u043a\u043e\u0432 \u043c\u043e\u0433\u0443\u0442 \u0431\u044b\u0442\u044c \u0441\u043c\u0435\u0449\u0435\u043d\u044b, \u0435\u0441\u043b\u0438 \u043f\u0440\u0438\u0437\u043d\u0430\u043a\u0438 \u043a\u043e\u0440\u0440\u0435\u043b\u0438\u0440\u0443\u044e\u0442 \u043c\u0435\u0436\u0434\u0443 \u0441\u043e\u0431\u043e\u0439 \u0438\u043b\u0438 \u0438\u043c\u0435\u044e\u0442 \u0440\u0430\u0437\u043d\u044b\u0439 \u043c\u0430\u0441\u0448\u0442\u0430\u0431/\u0447\u0438\u0441\u043b\u043e \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0439."
+}

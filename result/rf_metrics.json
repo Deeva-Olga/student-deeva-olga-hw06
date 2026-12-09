@@ -1,0 +1,28 @@
+{
+  "model": "random_forest",
+  "numTrees": 20,
+  "maxDepth": 10,
+  "maxBins": 32,
+  "featureSubsetStrategy": "sqrt",
+  "subsamplingRate": 0.8,
+  "cv_time_seconds": 183.25,
+  "train_time_seconds": 229.62,
+  "predict_time_seconds": 0.03,
+  "test_pr_auc": 0.5731,
+  "test_roc_auc": 0.657,
+  "test_log_loss": 0.6431,
+  "threshold": 0.5,
+  "test_accuracy": 0.6311,
+  "test_precision": 0.5985,
+  "test_recall": 0.3693,
+  "confusion_matrix": [
+    [
+      142804,
+      31208
+    ],
+    [
+      79459,
+      46529
+    ]
+  ]
+}

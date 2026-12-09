@@ -1,0 +1,32 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.6.0 -- /home/deeva/dwh_homework/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/deeva/dwh_homework/homework_06
+plugins: anyio-4.15.1
+collecting ... collected 7 items
+
+tests/test_logreg.py::test_sigmoid_extreme_values PASSED                 [ 14%]
+tests/test_logreg.py::test_gradient_finite_difference PASSED             [ 28%]
+tests/test_logreg.py::test_one_step_sgd_reduces_loss PASSED              [ 42%]
+tests/test_logreg.py::test_aggregated_gradients_match_batch PASSED       [ 57%]
+tests/test_logreg.py::test_reproducibility PASSED                        [ 71%]
+tests/test_logreg.py::test_no_data_leakage PASSED                        [ 85%]
+tests/test_logreg.py::test_spark_mllib_comparison PASSED                 [100%]
+
+=============================== warnings summary ===============================
+tests/test_logreg.py: 24 warnings
+  /home/deeva/dwh_homework/venv/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py:37: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+    if LooseVersion(pandas.__version__) < LooseVersion(minimum_pandas_version):
+
+tests/test_logreg.py::test_gradient_finite_difference
+tests/test_logreg.py::test_one_step_sgd_reduces_loss
+tests/test_logreg.py::test_aggregated_gradients_match_batch
+tests/test_logreg.py::test_no_data_leakage
+tests/test_logreg.py::test_no_data_leakage
+tests/test_logreg.py::test_no_data_leakage
+tests/test_logreg.py::test_spark_mllib_comparison
+  /home/deeva/dwh_homework/venv/lib/python3.12/site-packages/pyspark/sql/pandas/types.py:549: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
+    return pser.astype(pandas_type, copy=False)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 7 passed, 31 warnings in 22.16s ========================
