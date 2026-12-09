@@ -1,0 +1,13 @@
+{
+  "n_samples": 2000000,
+  "n_features": 8,
+  "churn_rate": 0.419253,
+  "split": {
+    "train": 1400000,
+    "validation": 300000,
+    "test": 300000
+  },
+  "generator_seed": 42,
+  "split_seed": 123,
+  "schema_version": "1.0"
+}

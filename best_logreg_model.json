@@ -1,0 +1,29 @@
+{
+  "w": [
+    0.32446569095210875,
+    -0.16302486952654818,
+    0.0035110786074836345,
+    -0.0018847075584241613,
+    0.002825243095793957,
+    0.34849385613311,
+    -0.2888380878698765,
+    0.1652636419395154
+  ],
+  "b": -0.34823823890545397,
+  "lr": 1.0,
+  "reg": 0.001,
+  "feature_cols": [
+    "monthly_charge",
+    "total_minutes",
+    "data_usage_gb",
+    "num_calls",
+    "num_sms",
+    "customer_service_calls",
+    "tenure_months",
+    "num_complaints"
+  ],
+  "final_pr_auc": 0.5769914749508108,
+  "final_val_loss": 0.6399866417883406,
+  "iterations": 25,
+  "stop_reason": "early_stopping (patience=5)"
+}
